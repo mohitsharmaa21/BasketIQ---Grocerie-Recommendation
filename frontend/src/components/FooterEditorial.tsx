@@ -1,0 +1,123 @@
+import React from 'react';
+import { ShoppingBag, Github, Linkedin, Globe } from 'lucide-react';
+
+export const FooterEditorial: React.FC = () => {
+  const scrollTo = (id: string) => {
+    const el = document.getElementById(id);
+    if (el) {
+      el.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
+  return (
+    <footer className="border-t border-zinc-200/80 dark:border-white/[0.08] bg-zinc-50 dark:bg-[#070709] pt-20 pb-12 text-zinc-500 dark:text-zinc-400 text-xs">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="pb-16 border-b border-zinc-200/80 dark:border-white/[0.06] flex flex-col lg:flex-row items-start lg:items-end justify-between gap-8">
+          <div className="space-y-3 max-w-2xl">
+            <span className="text-[10px] font-mono uppercase tracking-widest text-emerald-600 dark:text-[#d4ff00] font-bold">
+              BASKETIQ // CLOSING NOTES
+            </span>
+            <h3 className="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tighter text-zinc-950 dark:text-white leading-tight font-sans">
+              Better baskets start with better patterns.
+            </h3>
+          </div>
+
+          <div className="flex items-center gap-3">
+            <div className="w-10 h-10 rounded-xl bg-emerald-600 dark:bg-[#d4ff00] flex items-center justify-center text-white dark:text-zinc-950 font-black shadow-md shadow-emerald-500/20 dark:shadow-[#d4ff00]/20">
+              <ShoppingBag className="w-5 h-5 stroke-[2.5]" />
+            </div>
+            <div>
+              <div className="text-sm font-extrabold text-zinc-950 dark:text-white tracking-tight">Basket<span className="text-emerald-600 dark:text-[#d4ff00]">IQ</span></div>
+              <div className="text-[10px] font-mono text-zinc-500 dark:text-zinc-400">FP-Growth Grocery Intelligence</div>
+            </div>
+          </div>
+        </div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 py-12 border-b border-zinc-200/80 dark:border-white/[0.06]">
+          <div className="space-y-3">
+            <div className="text-xs font-mono uppercase tracking-widest text-zinc-900 dark:text-zinc-300 font-bold">Navigation</div>
+            <ul className="space-y-2 text-zinc-600 dark:text-zinc-400">
+              <li><button onClick={() => scrollTo('hero')} className="hover:text-zinc-950 dark:hover:text-white transition-colors">Overview</button></li>
+              <li><button onClick={() => scrollTo('recommender')} className="hover:text-zinc-950 dark:hover:text-white transition-colors">Basket Recommender</button></li>
+              <li><button onClick={() => scrollTo('how-it-works')} className="hover:text-zinc-950 dark:hover:text-white transition-colors">Pipeline Flow</button></li>
+              <li><button onClick={() => scrollTo('benchmarks')} className="hover:text-zinc-950 dark:hover:text-white transition-colors">Apriori vs FP-Growth</button></li>
+              <li><button onClick={() => scrollTo('architecture')} className="hover:text-zinc-950 dark:hover:text-white transition-colors">MLOps Blueprint</button></li>
+            </ul>
+          </div>
+
+          <div className="space-y-3">
+            <div className="text-xs font-mono uppercase tracking-widest text-zinc-900 dark:text-zinc-300 font-bold">Data &amp; Rules</div>
+            <ul className="space-y-1.5 text-[11px] font-mono text-zinc-600 dark:text-zinc-400">
+              <li>Transactions: <span className="text-zinc-900 dark:text-zinc-200">9,835</span></li>
+              <li>Products: <span className="text-zinc-900 dark:text-zinc-200">169 Unique</span></li>
+              <li>Frequent Itemsets: <span className="text-zinc-900 dark:text-zinc-200">1,001</span></li>
+              <li>Association Rules: <span className="text-zinc-900 dark:text-zinc-200">261 Filtered</span></li>
+              <li>Min Support: <span className="text-zinc-900 dark:text-zinc-200">0.50%</span></li>
+              <li>Min Confidence: <span className="text-zinc-900 dark:text-zinc-200">30.0%</span></li>
+              <li>Min Lift: <span className="text-emerald-600 dark:text-[#d4ff00]">2.00x</span></li>
+            </ul>
+          </div>
+
+          <div className="space-y-3">
+            <div className="text-xs font-mono uppercase tracking-widest text-zinc-900 dark:text-zinc-300 font-bold">Technology Stack</div>
+            <div className="flex flex-wrap gap-1.5">
+              <span className="px-2 py-1 rounded-md bg-zinc-200/70 dark:bg-zinc-900 border border-zinc-300/60 dark:border-white/[0.06] text-zinc-700 dark:text-zinc-300 text-[11px] font-mono">Python 3.14</span>
+              <span className="px-2 py-1 rounded-md bg-zinc-200/70 dark:bg-zinc-900 border border-zinc-300/60 dark:border-white/[0.06] text-emerald-700 dark:text-[#d4ff00] text-[11px] font-mono">FP-Growth</span>
+              <span className="px-2 py-1 rounded-md bg-zinc-200/70 dark:bg-zinc-900 border border-zinc-300/60 dark:border-white/[0.06] text-zinc-700 dark:text-zinc-300 text-[11px] font-mono">MLflow</span>
+              <span className="px-2 py-1 rounded-md bg-zinc-200/70 dark:bg-zinc-900 border border-zinc-300/60 dark:border-white/[0.06] text-zinc-700 dark:text-zinc-300 text-[11px] font-mono">Databricks</span>
+              <span className="px-2 py-1 rounded-md bg-zinc-200/70 dark:bg-zinc-900 border border-zinc-300/60 dark:border-white/[0.06] text-zinc-700 dark:text-zinc-300 text-[11px] font-mono">FastAPI</span>
+              <span className="px-2 py-1 rounded-md bg-zinc-200/70 dark:bg-zinc-900 border border-zinc-300/60 dark:border-white/[0.06] text-zinc-700 dark:text-zinc-300 text-[11px] font-mono">React 18</span>
+              <span className="px-2 py-1 rounded-md bg-zinc-200/70 dark:bg-zinc-900 border border-zinc-300/60 dark:border-white/[0.06] text-zinc-700 dark:text-zinc-300 text-[11px] font-mono">TypeScript</span>
+              <span className="px-2 py-1 rounded-md bg-zinc-200/70 dark:bg-zinc-900 border border-zinc-300/60 dark:border-white/[0.06] text-zinc-700 dark:text-zinc-300 text-[11px] font-mono">Tailwind CSS</span>
+            </div>
+          </div>
+
+          <div className="space-y-3">
+            <div className="text-xs font-mono uppercase tracking-widest text-zinc-900 dark:text-zinc-300 font-bold">Engineering Credit</div>
+            <div className="text-sm font-bold text-zinc-950 dark:text-white tracking-tight">
+              Built by Mohit Sharma
+            </div>
+            <p className="text-[11px] text-zinc-600 dark:text-zinc-400 leading-relaxed">
+              Built as a Machine Learning &amp; Data Mining project.
+            </p>
+            <div className="flex items-center gap-2 pt-2">
+              <a
+                href="https://github.com"
+                target="_blank"
+                rel="noreferrer"
+                className="p-2 rounded-xl bg-zinc-200/80 hover:bg-zinc-300 dark:bg-zinc-900 dark:hover:bg-zinc-800 text-zinc-700 dark:text-zinc-400 hover:text-zinc-950 dark:hover:text-white transition-colors border border-zinc-300 dark:border-white/[0.06]"
+                title="GitHub"
+              >
+                <Github className="w-4 h-4" />
+              </a>
+              <a
+                href="https://linkedin.com"
+                target="_blank"
+                rel="noreferrer"
+                className="p-2 rounded-xl bg-zinc-200/80 hover:bg-zinc-300 dark:bg-zinc-900 dark:hover:bg-zinc-800 text-zinc-700 dark:text-zinc-400 hover:text-emerald-600 dark:hover:text-[#d4ff00] transition-colors border border-zinc-300 dark:border-white/[0.06]"
+                title="LinkedIn"
+              >
+                <Linkedin className="w-4 h-4" />
+              </a>
+              <a
+                href="https://mohitsharmaa21.github.io/"
+                target="_blank"
+                rel="noreferrer"
+                className="p-2 rounded-xl bg-zinc-200/80 hover:bg-zinc-300 dark:bg-zinc-900 dark:hover:bg-zinc-800 text-zinc-700 dark:text-zinc-400 hover:text-emerald-600 dark:hover:text-[#d4ff00] transition-colors border border-zinc-300 dark:border-white/[0.06]"
+                title="Portfolio Website (mohitsharmaa21.github.io)"
+              >
+                <Globe className="w-4 h-4" />
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-zinc-500 dark:text-zinc-400 font-mono">
+          <div>
+            &copy; {new Date().getFullYear()} BasketIQ. All rights reserved.
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+};

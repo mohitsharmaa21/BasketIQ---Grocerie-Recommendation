@@ -1,0 +1,399 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grocery Recommendation System - Demo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+        
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+        }
+        
+        .cart-section {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+        
+        .cart-section h2 {
+            color: #333;
+            margin-bottom: 15px;
+        }
+        
+        .item-selector {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        
+        .item-checkbox {
+            display: flex;
+            align-items: center;
+            padding: 10px;
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .item-checkbox:hover {
+            border-color: #667eea;
+            transform: translateY(-2px);
+        }
+        
+        .item-checkbox.selected {
+            border-color: #667eea;
+            background: #f0f4ff;
+        }
+        
+        .item-checkbox input {
+            margin-right: 10px;
+            cursor: pointer;
+        }
+        
+        .btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 8px;
+            font-size: 1.1em;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+        
+        .btn:hover {
+            transform: scale(1.05);
+        }
+        
+        .btn:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+        
+        .recommendations-section {
+            margin-top: 30px;
+        }
+        
+        .recommendations-section h2 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+        
+        .loading {
+            text-align: center;
+            padding: 40px;
+            color: #666;
+        }
+        
+        .spinner {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #667eea;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 20px auto;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .recommendation-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        
+        .recommendation-card {
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 12px;
+            padding: 20px;
+            transition: all 0.3s;
+        }
+        
+        .recommendation-card:hover {
+            border-color: #667eea;
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.2);
+        }
+        
+        .recommendation-card h3 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 1.3em;
+        }
+        
+        .metrics {
+            display: flex;
+            gap: 15px;
+            margin: 15px 0;
+        }
+        
+        .metric {
+            flex: 1;
+            background: #f8f9fa;
+            padding: 10px;
+            border-radius: 6px;
+            text-align: center;
+        }
+        
+        .metric-label {
+            font-size: 0.8em;
+            color: #666;
+            margin-bottom: 5px;
+        }
+        
+        .metric-value {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #667eea;
+        }
+        
+        .triggered-by {
+            font-size: 0.9em;
+            color: #666;
+            margin-top: 10px;
+            padding-top: 10px;
+            border-top: 1px solid #e0e0e0;
+        }
+        
+        .error {
+            background: #fee;
+            border: 2px solid #f88;
+            color: #c33;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .empty-state {
+            text-align: center;
+            padding: 60px;
+            color: #999;
+        }
+        
+        .empty-state-icon {
+            font-size: 4em;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🛒 Grocery Recommendation System</h1>
+        <p class="subtitle">Powered by FP-Growth Association Rules (261 rules deployed)</p>
+        
+        <div class="cart-section">
+            <h2>Your Shopping Basket</h2>
+            <div class="item-selector" id="itemSelector"></div>
+            <button class="btn" id="getRecommendationsBtn">Get Recommendations</button>
+        </div>
+        
+        <div class="recommendations-section" id="recommendationsSection"></div>
+    </div>
+    
+    <script>
+        // Top 30 items from your dataset
+        const AVAILABLE_ITEMS = [
+            "whole milk", "other vegetables", "rolls/buns", "yogurt",
+            "root vegetables", "soda", "tropical fruit", "bottled water",
+            "citrus fruit", "sausage", "shopping bags", "pastry",
+            "pip fruit", "whipped/sour cream", "domestic eggs", "butter",
+            "brown bread", "newspapers", "canned beer", "bottled beer",
+            "chocolate", "coffee", "curd", "frankfurter", "fruit/vegetable juice",
+            "pork", "beef", "chicken", "cream cheese", "ham"
+        ];
+        
+        let selectedItems = [];
+        
+        // Initialize item selector
+        function initItemSelector() {
+            const selector = document.getElementById('itemSelector');
+            
+            AVAILABLE_ITEMS.forEach(item => {
+                const div = document.createElement('div');
+                div.className = 'item-checkbox';
+                div.innerHTML = `
+                    <input type="checkbox" id="item_${item}" value="${item}">
+                    <label for="item_${item}">${item}</label>
+                `;
+                
+                div.addEventListener('click', (e) => {
+                    if (e.target.tagName !== 'INPUT') {
+                        const checkbox = div.querySelector('input');
+                        checkbox.checked = !checkbox.checked;
+                        checkbox.dispatchEvent(new Event('change'));
+                    }
+                });
+                
+                const checkbox = div.querySelector('input');
+                checkbox.addEventListener('change', (e) => {
+                    if (e.target.checked) {
+                        selectedItems.push(item);
+                        div.classList.add('selected');
+                    } else {
+                        selectedItems = selectedItems.filter(i => i !== item);
+                        div.classList.remove('selected');
+                    }
+                });
+                
+                selector.appendChild(div);
+            });
+        }
+        
+        // Get recommendations (simulated - replace with actual API call)
+        async function getRecommendations() {
+            if (selectedItems.length === 0) {
+                showError('Please select at least one item from your basket.');
+                return;
+            }
+            
+            showLoading();
+            
+            // In production, replace this with actual API call:
+            /*
+            const response = await fetch('/api/recommendations', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    items: selectedItems,
+                    top_n: 8
+                })
+            });
+            const recommendations = await response.json();
+            */
+            
+            // Simulated response for demo
+            setTimeout(() => {
+                const mockRecommendations = generateMockRecommendations();
+                displayRecommendations(mockRecommendations);
+            }, 1000);
+        }
+        
+        function generateMockRecommendations() {
+            // Simple mock - in production, this comes from your API
+            const allItems = AVAILABLE_ITEMS.filter(item => !selectedItems.includes(item));
+            const numRecs = Math.min(8, allItems.length);
+            
+            return allItems.slice(0, numRecs).map((item, idx) => ({
+                recommended_item: item,
+                triggered_by: selectedItems.slice(0, 2).join(', '),
+                confidence_percentage: 30 + Math.random() * 60,
+                lift: 2.0 + Math.random() * 2.5,
+                support_percentage: 0.5 + Math.random() * 3
+            }));
+        }
+        
+        function showLoading() {
+            const section = document.getElementById('recommendationsSection');
+            section.innerHTML = `
+                <div class="loading">
+                    <div class="spinner"></div>
+                    <p>Finding the best recommendations for you...</p>
+                </div>
+            `;
+        }
+        
+        function showError(message) {
+            const section = document.getElementById('recommendationsSection');
+            section.innerHTML = `
+                <div class="error">
+                    <strong>Error:</strong> ${message}
+                </div>
+            `;
+        }
+        
+        function displayRecommendations(recommendations) {
+            const section = document.getElementById('recommendationsSection');
+            
+            if (recommendations.length === 0) {
+                section.innerHTML = `
+                    <div class="empty-state">
+                        <div class="empty-state-icon">🤔</div>
+                        <h3>No recommendations found</h3>
+                        <p>Try selecting different items from your basket.</p>
+                    </div>
+                `;
+                return;
+            }
+            
+            section.innerHTML = `
+                <h2>Recommended for You (${recommendations.length} items)</h2>
+                <div class="recommendation-grid" id="recommendationGrid"></div>
+            `;
+            
+            const grid = document.getElementById('recommendationGrid');
+            
+            recommendations.forEach(rec => {
+                const card = document.createElement('div');
+                card.className = 'recommendation-card';
+                card.innerHTML = `
+                    <h3>${rec.recommended_item}</h3>
+                    <div class="metrics">
+                        <div class="metric">
+                            <div class="metric-label">Confidence</div>
+                            <div class="metric-value">${rec.confidence_percentage.toFixed(0)}%</div>
+                        </div>
+                        <div class="metric">
+                            <div class="metric-label">Lift</div>
+                            <div class="metric-value">${rec.lift.toFixed(1)}x</div>
+                        </div>
+                        <div class="metric">
+                            <div class="metric-label">Support</div>
+                            <div class="metric-value">${rec.support_percentage.toFixed(1)}%</div>
+                        </div>
+                    </div>
+                    <div class="triggered-by">
+                        <strong>Based on:</strong> ${rec.triggered_by}
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+        
+        // Event listeners
+        document.getElementById('getRecommendationsBtn').addEventListener('click', getRecommendations);
+        
+        // Initialize
+        initItemSelector();
+    </script>
+</body>
+</html>

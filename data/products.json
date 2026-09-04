@@ -1,0 +1,1696 @@
+{
+  "total_products": 169,
+  "total_transactions": 9835,
+  "products": [
+    {
+      "id": "whole-milk",
+      "name": "whole milk",
+      "category": "Dairy & Eggs",
+      "count": 2513,
+      "frequency_pct": 25.55,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": true
+    },
+    {
+      "id": "other-vegetables",
+      "name": "other vegetables",
+      "category": "Produce & Fresh",
+      "count": 1903,
+      "frequency_pct": 19.35,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": true
+    },
+    {
+      "id": "rolls-buns",
+      "name": "rolls/buns",
+      "category": "Bakery & Grains",
+      "count": 1809,
+      "frequency_pct": 18.39,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": true
+    },
+    {
+      "id": "soda",
+      "name": "soda",
+      "category": "Beverages",
+      "count": 1715,
+      "frequency_pct": 17.44,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": true
+    },
+    {
+      "id": "yogurt",
+      "name": "yogurt",
+      "category": "Dairy & Eggs",
+      "count": 1372,
+      "frequency_pct": 13.95,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": true
+    },
+    {
+      "id": "bottled-water",
+      "name": "bottled water",
+      "category": "Beverages",
+      "count": 1087,
+      "frequency_pct": 11.05,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": false
+    },
+    {
+      "id": "root-vegetables",
+      "name": "root vegetables",
+      "category": "Produce & Fresh",
+      "count": 1072,
+      "frequency_pct": 10.9,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": true
+    },
+    {
+      "id": "tropical-fruit",
+      "name": "tropical fruit",
+      "category": "Produce & Fresh",
+      "count": 1032,
+      "frequency_pct": 10.49,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": true
+    },
+    {
+      "id": "shopping-bags",
+      "name": "shopping bags",
+      "category": "Household & Personal",
+      "count": 969,
+      "frequency_pct": 9.85,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": false
+    },
+    {
+      "id": "sausage",
+      "name": "sausage",
+      "category": "Meat & Seafood",
+      "count": 924,
+      "frequency_pct": 9.4,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": true
+    },
+    {
+      "id": "pastry",
+      "name": "pastry",
+      "category": "Bakery & Grains",
+      "count": 875,
+      "frequency_pct": 8.9,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": false
+    },
+    {
+      "id": "citrus-fruit",
+      "name": "citrus fruit",
+      "category": "Produce & Fresh",
+      "count": 814,
+      "frequency_pct": 8.28,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": false
+    },
+    {
+      "id": "bottled-beer",
+      "name": "bottled beer",
+      "category": "Beverages",
+      "count": 792,
+      "frequency_pct": 8.05,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": false
+    },
+    {
+      "id": "newspapers",
+      "name": "newspapers",
+      "category": "Household & Personal",
+      "count": 785,
+      "frequency_pct": 7.98,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": false
+    },
+    {
+      "id": "canned-beer",
+      "name": "canned beer",
+      "category": "Beverages",
+      "count": 764,
+      "frequency_pct": 7.77,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "pip-fruit",
+      "name": "pip fruit",
+      "category": "Produce & Fresh",
+      "count": 744,
+      "frequency_pct": 7.56,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": false
+    },
+    {
+      "id": "fruit-vegetable-juice",
+      "name": "fruit/vegetable juice",
+      "category": "Beverages",
+      "count": 711,
+      "frequency_pct": 7.23,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": false
+    },
+    {
+      "id": "whipped-sour-cream",
+      "name": "whipped/sour cream",
+      "category": "Dairy & Eggs",
+      "count": 705,
+      "frequency_pct": 7.17,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": false
+    },
+    {
+      "id": "brown-bread",
+      "name": "brown bread",
+      "category": "Bakery & Grains",
+      "count": 638,
+      "frequency_pct": 6.49,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": false
+    },
+    {
+      "id": "domestic-eggs",
+      "name": "domestic eggs",
+      "category": "Dairy & Eggs",
+      "count": 624,
+      "frequency_pct": 6.34,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": false
+    },
+    {
+      "id": "frankfurter",
+      "name": "frankfurter",
+      "category": "Meat & Seafood",
+      "count": 580,
+      "frequency_pct": 5.9,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": false
+    },
+    {
+      "id": "margarine",
+      "name": "margarine",
+      "category": "Pantry & Cooking",
+      "count": 576,
+      "frequency_pct": 5.86,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": false
+    },
+    {
+      "id": "coffee",
+      "name": "coffee",
+      "category": "Beverages",
+      "count": 571,
+      "frequency_pct": 5.81,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": false
+    },
+    {
+      "id": "pork",
+      "name": "pork",
+      "category": "Meat & Seafood",
+      "count": 567,
+      "frequency_pct": 5.77,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": false
+    },
+    {
+      "id": "butter",
+      "name": "butter",
+      "category": "Dairy & Eggs",
+      "count": 545,
+      "frequency_pct": 5.54,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": false
+    },
+    {
+      "id": "curd",
+      "name": "curd",
+      "category": "Dairy & Eggs",
+      "count": 524,
+      "frequency_pct": 5.33,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": false
+    },
+    {
+      "id": "beef",
+      "name": "beef",
+      "category": "Meat & Seafood",
+      "count": 516,
+      "frequency_pct": 5.25,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": false
+    },
+    {
+      "id": "napkins",
+      "name": "napkins",
+      "category": "Household & Personal",
+      "count": 515,
+      "frequency_pct": 5.24,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": false
+    },
+    {
+      "id": "chocolate",
+      "name": "chocolate",
+      "category": "Snacks & Sweets",
+      "count": 488,
+      "frequency_pct": 4.96,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "frozen-vegetables",
+      "name": "frozen vegetables",
+      "category": "Pantry & Cooking",
+      "count": 473,
+      "frequency_pct": 4.81,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": false
+    },
+    {
+      "id": "chicken",
+      "name": "chicken",
+      "category": "Meat & Seafood",
+      "count": 422,
+      "frequency_pct": 4.29,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": false
+    },
+    {
+      "id": "white-bread",
+      "name": "white bread",
+      "category": "Bakery & Grains",
+      "count": 414,
+      "frequency_pct": 4.21,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "cream-cheese",
+      "name": "cream cheese",
+      "category": "Dairy & Eggs",
+      "count": 390,
+      "frequency_pct": 3.97,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": false
+    },
+    {
+      "id": "waffles",
+      "name": "waffles",
+      "category": "Snacks & Sweets",
+      "count": 378,
+      "frequency_pct": 3.84,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "salty-snack",
+      "name": "salty snack",
+      "category": "Snacks & Sweets",
+      "count": 372,
+      "frequency_pct": 3.78,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "long-life-bakery-product",
+      "name": "long life bakery product",
+      "category": "Bakery & Grains",
+      "count": 368,
+      "frequency_pct": 3.74,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": false
+    },
+    {
+      "id": "dessert",
+      "name": "dessert",
+      "category": "Snacks & Sweets",
+      "count": 365,
+      "frequency_pct": 3.71,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "sugar",
+      "name": "sugar",
+      "category": "Pantry & Cooking",
+      "count": 333,
+      "frequency_pct": 3.39,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": false
+    },
+    {
+      "id": "UHT-milk",
+      "name": "UHT-milk",
+      "category": "Dairy & Eggs",
+      "count": 329,
+      "frequency_pct": 3.35,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "hamburger-meat",
+      "name": "hamburger meat",
+      "category": "Meat & Seafood",
+      "count": 327,
+      "frequency_pct": 3.32,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": false
+    },
+    {
+      "id": "berries",
+      "name": "berries",
+      "category": "Produce & Fresh",
+      "count": 327,
+      "frequency_pct": 3.32,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": false
+    },
+    {
+      "id": "hygiene-articles",
+      "name": "hygiene articles",
+      "category": "Household & Personal",
+      "count": 324,
+      "frequency_pct": 3.29,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": false
+    },
+    {
+      "id": "onions",
+      "name": "onions",
+      "category": "Produce & Fresh",
+      "count": 305,
+      "frequency_pct": 3.1,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": false
+    },
+    {
+      "id": "specialty-chocolate",
+      "name": "specialty chocolate",
+      "category": "Snacks & Sweets",
+      "count": 299,
+      "frequency_pct": 3.04,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "candy",
+      "name": "candy",
+      "category": "Snacks & Sweets",
+      "count": 294,
+      "frequency_pct": 2.99,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "misc.-beverages",
+      "name": "misc. beverages",
+      "category": "Beverages",
+      "count": 279,
+      "frequency_pct": 2.84,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "frozen-meals",
+      "name": "frozen meals",
+      "category": "Household & Personal",
+      "count": 279,
+      "frequency_pct": 2.84,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "oil",
+      "name": "oil",
+      "category": "Pantry & Cooking",
+      "count": 276,
+      "frequency_pct": 2.81,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": false
+    },
+    {
+      "id": "butter-milk",
+      "name": "butter milk",
+      "category": "Dairy & Eggs",
+      "count": 275,
+      "frequency_pct": 2.8,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": false
+    },
+    {
+      "id": "specialty-bar",
+      "name": "specialty bar",
+      "category": "Snacks & Sweets",
+      "count": 269,
+      "frequency_pct": 2.74,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "ham",
+      "name": "ham",
+      "category": "Meat & Seafood",
+      "count": 256,
+      "frequency_pct": 2.6,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "beverages",
+      "name": "beverages",
+      "category": "Pantry & Cooking",
+      "count": 256,
+      "frequency_pct": 2.6,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "meat",
+      "name": "meat",
+      "category": "Meat & Seafood",
+      "count": 254,
+      "frequency_pct": 2.58,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "ice-cream",
+      "name": "ice cream",
+      "category": "Snacks & Sweets",
+      "count": 246,
+      "frequency_pct": 2.5,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "hard-cheese",
+      "name": "hard cheese",
+      "category": "Dairy & Eggs",
+      "count": 241,
+      "frequency_pct": 2.45,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "sliced-cheese",
+      "name": "sliced cheese",
+      "category": "Dairy & Eggs",
+      "count": 241,
+      "frequency_pct": 2.45,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": false
+    },
+    {
+      "id": "cat-food",
+      "name": "cat food",
+      "category": "Household & Personal",
+      "count": 229,
+      "frequency_pct": 2.33,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "grapes",
+      "name": "grapes",
+      "category": "Produce & Fresh",
+      "count": 220,
+      "frequency_pct": 2.24,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": false
+    },
+    {
+      "id": "chewing-gum",
+      "name": "chewing gum",
+      "category": "Snacks & Sweets",
+      "count": 207,
+      "frequency_pct": 2.1,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "red-blush-wine",
+      "name": "red/blush wine",
+      "category": "Beverages",
+      "count": 189,
+      "frequency_pct": 1.92,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "detergent",
+      "name": "detergent",
+      "category": "Household & Personal",
+      "count": 189,
+      "frequency_pct": 1.92,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "white-wine",
+      "name": "white wine",
+      "category": "Beverages",
+      "count": 187,
+      "frequency_pct": 1.9,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "pickled-vegetables",
+      "name": "pickled vegetables",
+      "category": "Pantry & Cooking",
+      "count": 176,
+      "frequency_pct": 1.79,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "baking-powder",
+      "name": "baking powder",
+      "category": "Pantry & Cooking",
+      "count": 174,
+      "frequency_pct": 1.77,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": false
+    },
+    {
+      "id": "semi-finished-bread",
+      "name": "semi-finished bread",
+      "category": "Bakery & Grains",
+      "count": 174,
+      "frequency_pct": 1.77,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "dishes",
+      "name": "dishes",
+      "category": "Household & Personal",
+      "count": 173,
+      "frequency_pct": 1.76,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "flour",
+      "name": "flour",
+      "category": "Bakery & Grains",
+      "count": 171,
+      "frequency_pct": 1.74,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "potted-plants",
+      "name": "potted plants",
+      "category": "Produce & Fresh",
+      "count": 170,
+      "frequency_pct": 1.73,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "soft-cheese",
+      "name": "soft cheese",
+      "category": "Dairy & Eggs",
+      "count": 168,
+      "frequency_pct": 1.71,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": false
+    },
+    {
+      "id": "processed-cheese",
+      "name": "processed cheese",
+      "category": "Dairy & Eggs",
+      "count": 163,
+      "frequency_pct": 1.66,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "herbs",
+      "name": "herbs",
+      "category": "Produce & Fresh",
+      "count": 160,
+      "frequency_pct": 1.63,
+      "in_rules": true,
+      "is_antecedent": true,
+      "is_consequent": false
+    },
+    {
+      "id": "pasta",
+      "name": "pasta",
+      "category": "Bakery & Grains",
+      "count": 148,
+      "frequency_pct": 1.5,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "canned-fish",
+      "name": "canned fish",
+      "category": "Meat & Seafood",
+      "count": 148,
+      "frequency_pct": 1.5,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "seasonal-products",
+      "name": "seasonal products",
+      "category": "Pantry & Cooking",
+      "count": 140,
+      "frequency_pct": 1.42,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "cake-bar",
+      "name": "cake bar",
+      "category": "Snacks & Sweets",
+      "count": 130,
+      "frequency_pct": 1.32,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "packaged-fruit-vegetables",
+      "name": "packaged fruit/vegetables",
+      "category": "Produce & Fresh",
+      "count": 128,
+      "frequency_pct": 1.3,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "mustard",
+      "name": "mustard",
+      "category": "Pantry & Cooking",
+      "count": 118,
+      "frequency_pct": 1.2,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "frozen-fish",
+      "name": "frozen fish",
+      "category": "Meat & Seafood",
+      "count": 115,
+      "frequency_pct": 1.17,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "cling-film-bags",
+      "name": "cling film/bags",
+      "category": "Household & Personal",
+      "count": 112,
+      "frequency_pct": 1.14,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "spread-cheese",
+      "name": "spread cheese",
+      "category": "Dairy & Eggs",
+      "count": 110,
+      "frequency_pct": 1.12,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "liquor",
+      "name": "liquor",
+      "category": "Beverages",
+      "count": 109,
+      "frequency_pct": 1.11,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "salt",
+      "name": "salt",
+      "category": "Pantry & Cooking",
+      "count": 106,
+      "frequency_pct": 1.08,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "frozen-dessert",
+      "name": "frozen dessert",
+      "category": "Snacks & Sweets",
+      "count": 106,
+      "frequency_pct": 1.08,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "canned-vegetables",
+      "name": "canned vegetables",
+      "category": "Pantry & Cooking",
+      "count": 106,
+      "frequency_pct": 1.08,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "dish-cleaner",
+      "name": "dish cleaner",
+      "category": "Household & Personal",
+      "count": 103,
+      "frequency_pct": 1.05,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "flower-(seeds)",
+      "name": "flower (seeds)",
+      "category": "Produce & Fresh",
+      "count": 102,
+      "frequency_pct": 1.04,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "condensed-milk",
+      "name": "condensed milk",
+      "category": "Dairy & Eggs",
+      "count": 101,
+      "frequency_pct": 1.03,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "roll-products",
+      "name": "roll products",
+      "category": "Bakery & Grains",
+      "count": 101,
+      "frequency_pct": 1.03,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "pet-care",
+      "name": "pet care",
+      "category": "Household & Personal",
+      "count": 93,
+      "frequency_pct": 0.95,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "photo-film",
+      "name": "photo/film",
+      "category": "Household & Personal",
+      "count": 91,
+      "frequency_pct": 0.93,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "mayonnaise",
+      "name": "mayonnaise",
+      "category": "Pantry & Cooking",
+      "count": 90,
+      "frequency_pct": 0.92,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "chocolate-marshmallow",
+      "name": "chocolate marshmallow",
+      "category": "Snacks & Sweets",
+      "count": 89,
+      "frequency_pct": 0.9,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "sweet-spreads",
+      "name": "sweet spreads",
+      "category": "Pantry & Cooking",
+      "count": 89,
+      "frequency_pct": 0.9,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "candles",
+      "name": "candles",
+      "category": "Household & Personal",
+      "count": 88,
+      "frequency_pct": 0.89,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "dog-food",
+      "name": "dog food",
+      "category": "Household & Personal",
+      "count": 84,
+      "frequency_pct": 0.85,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "specialty-cheese",
+      "name": "specialty cheese",
+      "category": "Dairy & Eggs",
+      "count": 84,
+      "frequency_pct": 0.85,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "frozen-potato-products",
+      "name": "frozen potato products",
+      "category": "Household & Personal",
+      "count": 83,
+      "frequency_pct": 0.84,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "house-keeping-products",
+      "name": "house keeping products",
+      "category": "Household & Personal",
+      "count": 82,
+      "frequency_pct": 0.83,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "turkey",
+      "name": "turkey",
+      "category": "Meat & Seafood",
+      "count": 80,
+      "frequency_pct": 0.81,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "Instant-food-products",
+      "name": "Instant food products",
+      "category": "Pantry & Cooking",
+      "count": 79,
+      "frequency_pct": 0.8,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "liquor-(appetizer)",
+      "name": "liquor (appetizer)",
+      "category": "Beverages",
+      "count": 78,
+      "frequency_pct": 0.79,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "rice",
+      "name": "rice",
+      "category": "Bakery & Grains",
+      "count": 75,
+      "frequency_pct": 0.76,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "instant-coffee",
+      "name": "instant coffee",
+      "category": "Beverages",
+      "count": 73,
+      "frequency_pct": 0.74,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "popcorn",
+      "name": "popcorn",
+      "category": "Snacks & Sweets",
+      "count": 71,
+      "frequency_pct": 0.72,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "zwieback",
+      "name": "zwieback",
+      "category": "Bakery & Grains",
+      "count": 68,
+      "frequency_pct": 0.69,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "soups",
+      "name": "soups",
+      "category": "Pantry & Cooking",
+      "count": 67,
+      "frequency_pct": 0.68,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "finished-products",
+      "name": "finished products",
+      "category": "Household & Personal",
+      "count": 64,
+      "frequency_pct": 0.65,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "vinegar",
+      "name": "vinegar",
+      "category": "Pantry & Cooking",
+      "count": 64,
+      "frequency_pct": 0.65,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "female-sanitary-products",
+      "name": "female sanitary products",
+      "category": "Household & Personal",
+      "count": 60,
+      "frequency_pct": 0.61,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "kitchen-towels",
+      "name": "kitchen towels",
+      "category": "Household & Personal",
+      "count": 59,
+      "frequency_pct": 0.6,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "dental-care",
+      "name": "dental care",
+      "category": "Household & Personal",
+      "count": 57,
+      "frequency_pct": 0.58,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "cereals",
+      "name": "cereals",
+      "category": "Bakery & Grains",
+      "count": 56,
+      "frequency_pct": 0.57,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "sparkling-wine",
+      "name": "sparkling wine",
+      "category": "Beverages",
+      "count": 55,
+      "frequency_pct": 0.56,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "sauces",
+      "name": "sauces",
+      "category": "Pantry & Cooking",
+      "count": 54,
+      "frequency_pct": 0.55,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "softener",
+      "name": "softener",
+      "category": "Household & Personal",
+      "count": 54,
+      "frequency_pct": 0.55,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "jam",
+      "name": "jam",
+      "category": "Pantry & Cooking",
+      "count": 53,
+      "frequency_pct": 0.54,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "spices",
+      "name": "spices",
+      "category": "Pantry & Cooking",
+      "count": 51,
+      "frequency_pct": 0.52,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "curd-cheese",
+      "name": "curd cheese",
+      "category": "Dairy & Eggs",
+      "count": 50,
+      "frequency_pct": 0.51,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "cleaner",
+      "name": "cleaner",
+      "category": "Household & Personal",
+      "count": 50,
+      "frequency_pct": 0.51,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "liver-loaf",
+      "name": "liver loaf",
+      "category": "Meat & Seafood",
+      "count": 50,
+      "frequency_pct": 0.51,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "male-cosmetics",
+      "name": "male cosmetics",
+      "category": "Household & Personal",
+      "count": 45,
+      "frequency_pct": 0.46,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "rum",
+      "name": "rum",
+      "category": "Beverages",
+      "count": 44,
+      "frequency_pct": 0.45,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "meat-spreads",
+      "name": "meat spreads",
+      "category": "Meat & Seafood",
+      "count": 42,
+      "frequency_pct": 0.43,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "ketchup",
+      "name": "ketchup",
+      "category": "Pantry & Cooking",
+      "count": 42,
+      "frequency_pct": 0.43,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "light-bulbs",
+      "name": "light bulbs",
+      "category": "Household & Personal",
+      "count": 41,
+      "frequency_pct": 0.42,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "brandy",
+      "name": "brandy",
+      "category": "Beverages",
+      "count": 41,
+      "frequency_pct": 0.42,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "tea",
+      "name": "tea",
+      "category": "Beverages",
+      "count": 38,
+      "frequency_pct": 0.39,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "specialty-fat",
+      "name": "specialty fat",
+      "category": "Pantry & Cooking",
+      "count": 36,
+      "frequency_pct": 0.37,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "abrasive-cleaner",
+      "name": "abrasive cleaner",
+      "category": "Household & Personal",
+      "count": 35,
+      "frequency_pct": 0.36,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "skin-care",
+      "name": "skin care",
+      "category": "Household & Personal",
+      "count": 35,
+      "frequency_pct": 0.36,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "nuts-prunes",
+      "name": "nuts/prunes",
+      "category": "Snacks & Sweets",
+      "count": 33,
+      "frequency_pct": 0.34,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "artif.-sweetener",
+      "name": "artif. sweetener",
+      "category": "Pantry & Cooking",
+      "count": 32,
+      "frequency_pct": 0.33,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "canned-fruit",
+      "name": "canned fruit",
+      "category": "Pantry & Cooking",
+      "count": 32,
+      "frequency_pct": 0.33,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "syrup",
+      "name": "syrup",
+      "category": "Pantry & Cooking",
+      "count": 32,
+      "frequency_pct": 0.33,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "nut-snack",
+      "name": "nut snack",
+      "category": "Snacks & Sweets",
+      "count": 31,
+      "frequency_pct": 0.32,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "snack-products",
+      "name": "snack products",
+      "category": "Snacks & Sweets",
+      "count": 30,
+      "frequency_pct": 0.31,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "fish",
+      "name": "fish",
+      "category": "Meat & Seafood",
+      "count": 29,
+      "frequency_pct": 0.29,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "potato-products",
+      "name": "potato products",
+      "category": "Pantry & Cooking",
+      "count": 28,
+      "frequency_pct": 0.28,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "cookware",
+      "name": "cookware",
+      "category": "Household & Personal",
+      "count": 27,
+      "frequency_pct": 0.27,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "bathroom-cleaner",
+      "name": "bathroom cleaner",
+      "category": "Household & Personal",
+      "count": 27,
+      "frequency_pct": 0.27,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "soap",
+      "name": "soap",
+      "category": "Household & Personal",
+      "count": 26,
+      "frequency_pct": 0.26,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "cooking-chocolate",
+      "name": "cooking chocolate",
+      "category": "Pantry & Cooking",
+      "count": 25,
+      "frequency_pct": 0.25,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "tidbits",
+      "name": "tidbits",
+      "category": "Snacks & Sweets",
+      "count": 23,
+      "frequency_pct": 0.23,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "pudding-powder",
+      "name": "pudding powder",
+      "category": "Pantry & Cooking",
+      "count": 23,
+      "frequency_pct": 0.23,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "organic-sausage",
+      "name": "organic sausage",
+      "category": "Meat & Seafood",
+      "count": 22,
+      "frequency_pct": 0.22,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "cocoa-drinks",
+      "name": "cocoa drinks",
+      "category": "Beverages",
+      "count": 22,
+      "frequency_pct": 0.22,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "prosecco",
+      "name": "prosecco",
+      "category": "Beverages",
+      "count": 20,
+      "frequency_pct": 0.2,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "flower-soil-fertilizer",
+      "name": "flower soil/fertilizer",
+      "category": "Produce & Fresh",
+      "count": 19,
+      "frequency_pct": 0.19,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "ready-soups",
+      "name": "ready soups",
+      "category": "Pantry & Cooking",
+      "count": 18,
+      "frequency_pct": 0.18,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "specialty-vegetables",
+      "name": "specialty vegetables",
+      "category": "Produce & Fresh",
+      "count": 17,
+      "frequency_pct": 0.17,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "organic-products",
+      "name": "organic products",
+      "category": "Household & Personal",
+      "count": 16,
+      "frequency_pct": 0.16,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "decalcifier",
+      "name": "decalcifier",
+      "category": "Household & Personal",
+      "count": 15,
+      "frequency_pct": 0.15,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "honey",
+      "name": "honey",
+      "category": "Pantry & Cooking",
+      "count": 15,
+      "frequency_pct": 0.15,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "cream",
+      "name": "cream",
+      "category": "Dairy & Eggs",
+      "count": 13,
+      "frequency_pct": 0.13,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "frozen-fruits",
+      "name": "frozen fruits",
+      "category": "Snacks & Sweets",
+      "count": 12,
+      "frequency_pct": 0.12,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "hair-spray",
+      "name": "hair spray",
+      "category": "Household & Personal",
+      "count": 11,
+      "frequency_pct": 0.11,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "rubbing-alcohol",
+      "name": "rubbing alcohol",
+      "category": "Household & Personal",
+      "count": 10,
+      "frequency_pct": 0.1,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "liqueur",
+      "name": "liqueur",
+      "category": "Pantry & Cooking",
+      "count": 9,
+      "frequency_pct": 0.09,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "whisky",
+      "name": "whisky",
+      "category": "Beverages",
+      "count": 8,
+      "frequency_pct": 0.08,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "salad-dressing",
+      "name": "salad dressing",
+      "category": "Pantry & Cooking",
+      "count": 8,
+      "frequency_pct": 0.08,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "make-up-remover",
+      "name": "make up remover",
+      "category": "Pantry & Cooking",
+      "count": 8,
+      "frequency_pct": 0.08,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "toilet-cleaner",
+      "name": "toilet cleaner",
+      "category": "Household & Personal",
+      "count": 7,
+      "frequency_pct": 0.07,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "frozen-chicken",
+      "name": "frozen chicken",
+      "category": "Meat & Seafood",
+      "count": 6,
+      "frequency_pct": 0.06,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "baby-cosmetics",
+      "name": "baby cosmetics",
+      "category": "Household & Personal",
+      "count": 6,
+      "frequency_pct": 0.06,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "bags",
+      "name": "bags",
+      "category": "Household & Personal",
+      "count": 4,
+      "frequency_pct": 0.04,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "kitchen-utensil",
+      "name": "kitchen utensil",
+      "category": "Household & Personal",
+      "count": 4,
+      "frequency_pct": 0.04,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "preservation-products",
+      "name": "preservation products",
+      "category": "Pantry & Cooking",
+      "count": 2,
+      "frequency_pct": 0.02,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "sound-storage-medium",
+      "name": "sound storage medium",
+      "category": "Household & Personal",
+      "count": 1,
+      "frequency_pct": 0.01,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    },
+    {
+      "id": "baby-food",
+      "name": "baby food",
+      "category": "Pantry & Cooking",
+      "count": 1,
+      "frequency_pct": 0.01,
+      "in_rules": false,
+      "is_antecedent": false,
+      "is_consequent": false
+    }
+  ]
+}
