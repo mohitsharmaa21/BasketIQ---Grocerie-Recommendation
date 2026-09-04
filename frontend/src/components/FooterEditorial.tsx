@@ -108,6 +108,17 @@ export const FooterEditorial: React.FC = () => {
               >
                 <Globe className="w-4 h-4" />
               </a>
+              <a
+                href="https://www.kaggle.com/mohitsharma7231"
+                target="_blank"
+                rel="noreferrer"
+                className="p-2 rounded-xl bg-zinc-200/80 hover:bg-zinc-300 dark:bg-zinc-900 dark:hover:bg-zinc-800 text-zinc-700 dark:text-zinc-400 hover:text-sky-500 dark:hover:text-[#20BEFF] transition-colors border border-zinc-300 dark:border-white/[0.06]"
+                title="Kaggle Profile (mohitsharma7231)"
+              >
+                <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                  <path d="M18.825 23.859c-.022.092-.117.141-.281.141h-3.139c-.187 0-.351-.082-.492-.248l-5.178-6.589-1.448 1.374v5.181c0 .205-.092.341-.281.341H5.167c-.187 0-.281-.136-.281-.341V.341C4.886.136 4.98 0 5.167 0h2.839c.189 0 .281.136.281.341v14.472l6.233-6.425c.141-.164.305-.247.492-.247h3.326c.164 0 .259.05.281.141.022.115-.022.217-.141.306l-6.912 7.03 7.053 7.935c.119.117.163.22.141.306z" />
+                </svg>
+              </a>
             </div>
           </div>
         </div>
