@@ -82,20 +82,20 @@ export const FooterEditorial: React.FC = () => {
             </p>
             <div className="flex items-center gap-2 pt-2">
               <a
-                href="https://github.com"
+                href="https://github.com/mohitsharmaa21"
                 target="_blank"
                 rel="noreferrer"
                 className="p-2 rounded-xl bg-zinc-200/80 hover:bg-zinc-300 dark:bg-zinc-900 dark:hover:bg-zinc-800 text-zinc-700 dark:text-zinc-400 hover:text-zinc-950 dark:hover:text-white transition-colors border border-zinc-300 dark:border-white/[0.06]"
-                title="GitHub"
+                title="GitHub (mohitsharmaa21)"
               >
                 <Github className="w-4 h-4" />
               </a>
               <a
-                href="https://linkedin.com"
+                href="https://in.linkedin.com/in/mohit-sharma2005"
                 target="_blank"
                 rel="noreferrer"
                 className="p-2 rounded-xl bg-zinc-200/80 hover:bg-zinc-300 dark:bg-zinc-900 dark:hover:bg-zinc-800 text-zinc-700 dark:text-zinc-400 hover:text-emerald-600 dark:hover:text-[#d4ff00] transition-colors border border-zinc-300 dark:border-white/[0.06]"
-                title="LinkedIn"
+                title="LinkedIn (Mohit Sharma)"
               >
                 <Linkedin className="w-4 h-4" />
               </a>

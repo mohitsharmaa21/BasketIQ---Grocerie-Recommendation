@@ -63,20 +63,20 @@ export const Footer: React.FC = () => {
             </p>
             <div className="flex items-center gap-3 pt-1">
               <a
-                href="https://github.com"
+                href="https://github.com/mohitsharmaa21"
                 target="_blank"
                 rel="noreferrer"
                 className="p-2 rounded-lg bg-zinc-900 hover:bg-zinc-800 text-zinc-400 hover:text-white transition-colors border border-white/5"
-                title="GitHub Profile"
+                title="GitHub Profile (mohitsharmaa21)"
               >
                 <Github className="w-4 h-4" />
               </a>
               <a
-                href="https://linkedin.com"
+                href="https://in.linkedin.com/in/mohit-sharma2005"
                 target="_blank"
                 rel="noreferrer"
                 className="p-2 rounded-lg bg-zinc-900 hover:bg-zinc-800 text-zinc-400 hover:text-sky-400 transition-colors border border-white/5"
-                title="LinkedIn Profile"
+                title="LinkedIn Profile (Mohit Sharma)"
               >
                 <Linkedin className="w-4 h-4" />
               </a>
