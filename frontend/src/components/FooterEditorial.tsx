@@ -80,45 +80,58 @@ export const FooterEditorial: React.FC = () => {
             <p className="text-[11px] text-zinc-600 dark:text-zinc-400 leading-relaxed">
               Built as a Machine Learning &amp; Data Mining project.
             </p>
-            <div className="flex items-center gap-2 pt-2">
-              <a
-                href="https://github.com/mohitsharmaa21"
-                target="_blank"
-                rel="noreferrer"
-                className="p-2 rounded-xl bg-zinc-200/80 hover:bg-zinc-300 dark:bg-zinc-900 dark:hover:bg-zinc-800 text-zinc-700 dark:text-zinc-400 hover:text-zinc-950 dark:hover:text-white transition-colors border border-zinc-300 dark:border-white/[0.06]"
-                title="GitHub (mohitsharmaa21)"
-              >
-                <Github className="w-4 h-4" />
-              </a>
-              <a
-                href="https://in.linkedin.com/in/mohit-sharma2005"
-                target="_blank"
-                rel="noreferrer"
-                className="p-2 rounded-xl bg-zinc-200/80 hover:bg-zinc-300 dark:bg-zinc-900 dark:hover:bg-zinc-800 text-zinc-700 dark:text-zinc-400 hover:text-emerald-600 dark:hover:text-[#d4ff00] transition-colors border border-zinc-300 dark:border-white/[0.06]"
-                title="LinkedIn (Mohit Sharma)"
-              >
-                <Linkedin className="w-4 h-4" />
-              </a>
-              <a
-                href="https://mohitsharmaa21.github.io/"
-                target="_blank"
-                rel="noreferrer"
-                className="p-2 rounded-xl bg-zinc-200/80 hover:bg-zinc-300 dark:bg-zinc-900 dark:hover:bg-zinc-800 text-zinc-700 dark:text-zinc-400 hover:text-emerald-600 dark:hover:text-[#d4ff00] transition-colors border border-zinc-300 dark:border-white/[0.06]"
-                title="Portfolio Website (mohitsharmaa21.github.io)"
-              >
-                <Globe className="w-4 h-4" />
-              </a>
-              <a
-                href="https://www.kaggle.com/mohitsharma7231"
-                target="_blank"
-                rel="noreferrer"
-                className="p-2 rounded-xl bg-zinc-200/80 hover:bg-zinc-300 dark:bg-zinc-900 dark:hover:bg-zinc-800 text-zinc-700 dark:text-zinc-400 hover:text-sky-500 dark:hover:text-[#20BEFF] transition-colors border border-zinc-300 dark:border-white/[0.06]"
-                title="Kaggle Profile (mohitsharma7231)"
-              >
-                <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                  <path d="M18.825 23.859c-.022.092-.117.141-.281.141h-3.139c-.187 0-.351-.082-.492-.248l-5.178-6.589-1.448 1.374v5.181c0 .205-.092.341-.281.341H5.167c-.187 0-.281-.136-.281-.341V.341C4.886.136 4.98 0 5.167 0h2.839c.189 0 .281.136.281.341v14.472l6.233-6.425c.141-.164.305-.247.492-.247h3.326c.164 0 .259.05.281.141.022.115-.022.217-.141.306l-6.912 7.03 7.053 7.935c.119.117.163.22.141.306z" />
-                </svg>
-              </a>
+            <div className="flex flex-wrap items-center pt-2">
+              <div className="inline-flex flex-wrap items-center rounded-xl bg-white dark:bg-[#0c0c10] border border-zinc-200 dark:border-white/[0.1] shadow-sm divide-x divide-zinc-200 dark:divide-white/[0.08] overflow-hidden">
+                {/* LinkedIn */}
+                <a
+                  href="https://in.linkedin.com/in/mohit-sharma2005"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-2 px-3 py-1.5 text-xs font-semibold text-zinc-700 dark:text-zinc-300 hover:text-[#0a66c2] dark:hover:text-[#38bdf8] hover:bg-zinc-50 dark:hover:bg-white/[0.04] transition-all group"
+                  title="LinkedIn Profile"
+                >
+                  <Linkedin className="w-3.5 h-3.5 text-[#0a66c2] group-hover:scale-110 transition-transform" />
+                  <span>LinkedIn</span>
+                </a>
+
+                {/* GitHub */}
+                <a
+                  href="https://github.com/mohitsharmaa21"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-2 px-3 py-1.5 text-xs font-semibold text-zinc-700 dark:text-zinc-300 hover:text-zinc-950 dark:hover:text-white hover:bg-zinc-50 dark:hover:bg-white/[0.04] transition-all group"
+                  title="GitHub Profile"
+                >
+                  <Github className="w-3.5 h-3.5 text-zinc-800 dark:text-zinc-200 group-hover:scale-110 transition-transform" />
+                  <span>GitHub</span>
+                </a>
+
+                {/* Kaggle */}
+                <a
+                  href="https://www.kaggle.com/mohitsharma7231"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-2 px-3 py-1.5 text-xs font-semibold text-zinc-700 dark:text-zinc-300 hover:text-[#20BEFF] dark:hover:text-[#20BEFF] hover:bg-zinc-50 dark:hover:bg-white/[0.04] transition-all group"
+                  title="Kaggle Profile"
+                >
+                  <svg className="w-3.5 h-3.5 fill-[#20BEFF] group-hover:scale-110 transition-transform" viewBox="0 0 24 24">
+                    <path d="M18.825 23.859c-.022.092-.117.141-.281.141h-3.139c-.187 0-.351-.082-.492-.248l-5.178-6.589-1.448 1.374v5.181c0 .205-.092.341-.281.341H5.167c-.187 0-.281-.136-.281-.341V.341C4.886.136 4.98 0 5.167 0h2.839c.189 0 .281.136.281.341v14.472l6.233-6.425c.141-.164.305-.247.492-.247h3.326c.164 0 .259.05.281.141.022.115-.022.217-.141.306l-6.912 7.03 7.053 7.935c.119.117.163.22.141.306z" />
+                  </svg>
+                  <span>Kaggle</span>
+                </a>
+
+                {/* Portfolio */}
+                <a
+                  href="https://mohitsharmaa21.github.io/"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-2 px-3 py-1.5 text-xs font-semibold text-zinc-700 dark:text-zinc-300 hover:text-emerald-600 dark:hover:text-[#d4ff00] hover:bg-zinc-50 dark:hover:bg-white/[0.04] transition-all group"
+                  title="Portfolio Website"
+                >
+                  <Globe className="w-3.5 h-3.5 text-emerald-600 dark:text-[#d4ff00] group-hover:scale-110 transition-transform" />
+                  <span>Portfolio</span>
+                </a>
+              </div>
             </div>
           </div>
         </div>
