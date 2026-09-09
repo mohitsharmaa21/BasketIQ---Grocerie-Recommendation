@@ -1,4 +1,4 @@
-﻿"""
+"""
 Databricks Model Serving Client
 Encapsulates secure HTTP communication with deployed Databricks Serving Endpoint.
 Converts incoming RecommendationRequest into Databricks inference payloads,
@@ -61,6 +61,7 @@ class DatabricksClient:
         """
         recs: List[RecommendationItem] = []
         basket_lower = set(x.strip().lower() for x in basket)
+        seen_items = set()
         
         # Extract prediction list
         predictions = []
@@ -76,7 +77,7 @@ class DatabricksClient:
         elif isinstance(raw_data, list):
             predictions = raw_data
 
-        for idx, item_data in enumerate(predictions[:top_n], start=1):
+        for idx, item_data in enumerate(predictions, start=1):
             if not isinstance(item_data, dict):
                 continue
                 
@@ -88,8 +89,12 @@ class DatabricksClient:
                 item_data.get("consequent") or ""
             ).strip().lower()
 
-            if not rec_item or rec_item in basket_lower:
+            if not rec_item or rec_item in basket_lower or rec_item in seen_items:
                 continue
+
+            seen_items.add(rec_item)
+            if len(recs) >= top_n:
+                break
 
             # Extract triggered_by
             raw_triggered = (

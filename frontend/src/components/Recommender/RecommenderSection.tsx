@@ -25,6 +25,7 @@ export const RecommenderSection: React.FC<RecommenderSectionProps> = ({
   const [hasRequested, setHasRequested] = useState<boolean>(false);
   const [source, setSource] = useState<string | null>(null);
   const [executionTimeMs, setExecutionTimeMs] = useState<number | null>(null);
+  const [expandedCardId, setExpandedCardId] = useState<string | null>(null);
   const resultsRef = useRef<HTMLDivElement>(null);
 
   const handleAddItem = (item: string) => {
@@ -75,6 +76,7 @@ export const RecommenderSection: React.FC<RecommenderSectionProps> = ({
     setError(null);
     setLoadingStage('Scanning basket items...');
     setHasRequested(true);
+    setExpandedCardId(null);
 
     // Smoothly float/scroll down to results view
     setTimeout(scrollToResults, 100);
@@ -86,12 +88,14 @@ export const RecommenderSection: React.FC<RecommenderSectionProps> = ({
       setRecommendations(response.recommendations);
       setSource(response.source);
       setExecutionTimeMs(response.execution_time_ms);
+      setExpandedCardId(null);
 
       // Re-align scroll once cards render
       setTimeout(scrollToResults, 150);
     } catch (err: any) {
       setError(err.message || 'Unable to reach the recommendation service right now. Please try again.');
       setRecommendations([]);
+      setExpandedCardId(null);
       setTimeout(scrollToResults, 100);
     } finally {
       setIsLoading(false);
@@ -222,14 +226,21 @@ export const RecommenderSection: React.FC<RecommenderSectionProps> = ({
 
               {recommendations.length > 0 ? (
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                  {recommendations.map(rec => (
-                    <RecommendationCard
-                      key={rec.item}
-                      recommendation={rec}
-                      onAddToBasket={handleAddItem}
-                      isInBasket={selectedItems.includes(rec.item)}
-                    />
-                  ))}
+                  {recommendations.map((rec, idx) => {
+                    const cardId = `${rec.item}-${idx}`;
+                    return (
+                      <RecommendationCard
+                        key={cardId}
+                        recommendation={rec}
+                        onAddToBasket={handleAddItem}
+                        isInBasket={selectedItems.includes(rec.item)}
+                        isExpanded={expandedCardId === cardId}
+                        onToggleExpand={() =>
+                          setExpandedCardId(prev => (prev === cardId ? null : cardId))
+                        }
+                      />
+                    );
+                  })}
                 </div>
               ) : (
                 <EmptyState
