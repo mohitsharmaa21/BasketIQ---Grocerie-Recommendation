@@ -27,7 +27,7 @@ export const ProductSearch: React.FC<ProductSearchProps> = ({
 
     const list = Object.keys(counts).sort().map(cat => ({
       name: cat,
-      count: counts[cat]
+      count: counts[cat],
     }));
 
     return [{ name: 'All', count: products.length }, ...list];
@@ -46,12 +46,15 @@ export const ProductSearch: React.FC<ProductSearchProps> = ({
     return list;
   }, [products, selectedCategory, query]);
 
-  // Global "/" key shortcut to focus search
+  // Keyboard shortcuts: "/" to focus, "Escape" to clear & blur
   useEffect(() => {
     const handleGlobalKey = (e: KeyboardEvent) => {
       if (e.key === '/' && document.activeElement !== inputRef.current) {
         e.preventDefault();
         inputRef.current?.focus();
+      } else if (e.key === 'Escape' && document.activeElement === inputRef.current) {
+        setQuery('');
+        inputRef.current?.blur();
       }
     };
     window.addEventListener('keydown', handleGlobalKey);
@@ -63,14 +66,15 @@ export const ProductSearch: React.FC<ProductSearchProps> = ({
       {/* Search Input Bar */}
       <div className="relative">
         <div className="relative flex items-center">
-          <Search className="absolute left-4 w-4 h-4 text-zinc-400 dark:text-zinc-500 pointer-events-none" />
+          <Search className="absolute left-4 w-4 h-4 text-zinc-400 dark:text-zinc-500 pointer-events-none transition-colors" />
           <input
             ref={inputRef}
             type="text"
             value={query}
             onChange={e => setQuery(e.target.value)}
-            placeholder="Search products or pick from categories below..."
-            className="w-full pl-11 pr-14 py-3 rounded-xl bg-white dark:bg-[#09090c] border border-zinc-200 dark:border-white/[0.08] text-zinc-950 dark:text-white placeholder-zinc-400 dark:placeholder-zinc-500 text-sm font-medium focus:outline-none focus:border-emerald-500 dark:focus:border-[#d4ff00]/60 focus:ring-1 focus:ring-emerald-500/20 dark:focus:ring-[#d4ff00]/30 transition-all font-sans shadow-sm dark:shadow-none"
+            placeholder="Search 169 grocery products or select by category below..."
+            className="w-full pl-11 pr-14 py-3 rounded-xl bg-white dark:bg-[#09090c] border border-zinc-200 dark:border-white/[0.08] text-zinc-950 dark:text-white placeholder-zinc-400 dark:placeholder-zinc-500 text-sm font-medium focus:outline-none focus:border-emerald-500 dark:focus:border-[#d4ff00]/70 focus:ring-2 focus:ring-emerald-500/15 dark:focus:ring-[#d4ff00]/20 transition-all font-sans shadow-sm dark:shadow-none"
+            aria-label="Search products"
           />
 
           <div className="absolute right-3 flex items-center gap-1.5">
@@ -81,12 +85,13 @@ export const ProductSearch: React.FC<ProductSearchProps> = ({
                   inputRef.current?.focus();
                 }}
                 className="p-1 rounded-md text-zinc-400 hover:text-zinc-700 dark:text-zinc-500 dark:hover:text-white transition-colors"
-                title="Clear input"
+                title="Clear input (Esc)"
+                aria-label="Clear search input"
               >
                 <X className="w-4 h-4" />
               </button>
             ) : (
-              <span className="hidden sm:inline-flex text-[10px] font-mono px-1.5 py-0.5 rounded bg-zinc-100 dark:bg-zinc-800 border border-zinc-200 dark:border-white/[0.06] text-zinc-500">
+              <span className="hidden sm:inline-flex text-[10px] font-mono px-1.5 py-0.5 rounded bg-zinc-100 dark:bg-zinc-800 border border-zinc-200 dark:border-white/[0.06] text-zinc-400 dark:text-zinc-500">
                 /
               </span>
             )}
@@ -102,7 +107,7 @@ export const ProductSearch: React.FC<ProductSearchProps> = ({
             <button
               key={cat.name}
               onClick={() => setSelectedCategory(cat.name)}
-              className={`px-3 py-1.5 rounded-xl font-medium whitespace-nowrap transition-all text-[11px] flex items-center gap-1.5 ${
+              className={`px-3 py-1.5 rounded-xl font-medium whitespace-nowrap transition-all text-[11px] flex items-center gap-1.5 select-none ${
                 isSelected
                   ? 'bg-zinc-900 text-white dark:bg-white dark:text-zinc-950 font-bold shadow-sm scale-[1.02]'
                   : 'bg-zinc-100 text-zinc-600 hover:text-zinc-900 dark:bg-zinc-900/80 dark:text-zinc-400 dark:hover:text-white border border-zinc-200/80 dark:border-white/[0.06]'
@@ -146,7 +151,7 @@ export const ProductSearch: React.FC<ProductSearchProps> = ({
             <strong className="text-zinc-800 dark:text-zinc-200">{selectedCategory}</strong>
             <span>({displayedProducts.length} items)</span>
           </span>
-          <span className="text-[10px] text-zinc-400 dark:text-zinc-500">Tap item to toggle</span>
+          <span className="text-[10px] text-zinc-400 dark:text-zinc-500">Tap product to toggle</span>
         </div>
 
         {displayedProducts.length > 0 ? (
@@ -158,15 +163,13 @@ export const ProductSearch: React.FC<ProductSearchProps> = ({
                 <button
                   key={prod.id}
                   onClick={() => onToggleItem(prod.name)}
-                  className={`p-2.5 rounded-xl text-left transition-all border flex items-center justify-between gap-2 group text-xs ${
+                  className={`p-2.5 rounded-xl text-left transition-all border flex items-center justify-between gap-2 group text-xs select-none active:scale-[0.98] ${
                     isSelected
                       ? 'bg-emerald-50 border-emerald-500 text-emerald-950 dark:bg-[#d4ff00]/15 dark:border-[#d4ff00] dark:text-[#d4ff00] font-bold shadow-sm'
                       : 'bg-white hover:bg-zinc-50 text-zinc-700 hover:text-zinc-950 border-zinc-200/90 dark:bg-zinc-900/80 dark:hover:bg-zinc-800/90 dark:text-zinc-300 dark:hover:text-white dark:border-white/[0.08]'
                   }`}
                 >
-                  <span className="capitalize truncate font-medium">
-                    {prod.name}
-                  </span>
+                  <span className="capitalize truncate font-medium">{prod.name}</span>
 
                   <span
                     className={`w-5 h-5 rounded-md flex items-center justify-center shrink-0 transition-transform ${

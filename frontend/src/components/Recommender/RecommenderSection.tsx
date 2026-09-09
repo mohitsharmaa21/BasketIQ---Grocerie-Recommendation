@@ -6,6 +6,7 @@ import { ProductSearch } from './ProductSearch';
 import { BasketView } from './BasketView';
 import { RecommendationCard } from './RecommendationCard';
 import { EmptyState } from './EmptyState';
+import { IntelligenceCore } from './IntelligenceCore';
 
 interface RecommenderSectionProps {
   products: ProductItem[];
@@ -82,9 +83,12 @@ export const RecommenderSection: React.FC<RecommenderSectionProps> = ({
     setTimeout(scrollToResults, 100);
 
     try {
-      setTimeout(() => setLoadingStage('Finding relevant associations...'), 150);
+      // Parallelize actual API request with a smooth signature animation window (~1.3s)
+      const [response] = await Promise.all([
+        apiService.getRecommendations(selectedItems, topN),
+        new Promise(resolve => setTimeout(resolve, 1300)),
+      ]);
 
-      const response = await apiService.getRecommendations(selectedItems, topN);
       setRecommendations(response.recommendations);
       setSource(response.source);
       setExecutionTimeMs(response.execution_time_ms);
@@ -128,8 +132,12 @@ export const RecommenderSection: React.FC<RecommenderSectionProps> = ({
             <div>
               <div className="flex items-center justify-between pb-4 border-b border-zinc-200/80 dark:border-white/[0.06]">
                 <div>
-                  <div className="text-xs font-mono uppercase tracking-widest text-zinc-500 dark:text-zinc-400">Inventory Catalog</div>
-                  <h3 className="text-base font-extrabold text-zinc-950 dark:text-white tracking-tight">Verified Grocery Vocabulary</h3>
+                  <div className="text-xs font-mono uppercase tracking-widest text-zinc-500 dark:text-zinc-400">
+                    Inventory Catalog
+                  </div>
+                  <h3 className="text-base font-extrabold text-zinc-950 dark:text-white tracking-tight">
+                    Verified Grocery Vocabulary
+                  </h3>
                 </div>
                 <span className="text-xs font-mono px-2.5 py-1 rounded-md bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-white/[0.06] text-zinc-600 dark:text-zinc-400">
                   {products.length} Products
@@ -162,15 +170,10 @@ export const RecommenderSection: React.FC<RecommenderSectionProps> = ({
 
         {/* Floating Target Results Anchor */}
         <div ref={resultsRef} className="scroll-mt-28">
+          {/* Signature Association Intelligence Core State */}
           {isLoading && (
-            <div className="max-w-md mx-auto my-12 p-6 rounded-2xl surface-card text-center space-y-3 border border-emerald-500/30 dark:border-[#d4ff00]/30 shadow-lg animate-fadeIn">
-              <div className="flex items-center justify-center gap-2">
-                <span className="h-2 w-2 rounded-full bg-emerald-500 dark:bg-[#d4ff00] animate-ping"></span>
-                <span className="text-sm font-bold text-zinc-950 dark:text-white tracking-tight">{loadingStage}</span>
-              </div>
-              <p className="text-xs text-zinc-500 dark:text-zinc-400 font-mono">
-                Querying 261 deployed FP-Growth association rules
-              </p>
+            <div className="my-6 animate-fadeIn">
+              <IntelligenceCore basketItems={selectedItems} stageText={loadingStage} />
             </div>
           )}
 
@@ -194,7 +197,7 @@ export const RecommenderSection: React.FC<RecommenderSectionProps> = ({
           )}
 
           {hasRequested && !isLoading && (
-            <div className="space-y-8 animate-fadeIn">
+            <div className="space-y-6 animate-fadeIn">
               <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-4 pb-4 border-b border-zinc-200/80 dark:border-white/[0.08]">
                 <div>
                   <div className="text-[10px] font-mono uppercase tracking-widest text-emerald-600 dark:text-[#d4ff00] font-bold">
@@ -231,6 +234,7 @@ export const RecommenderSection: React.FC<RecommenderSectionProps> = ({
                     return (
                       <RecommendationCard
                         key={cardId}
+                        index={idx}
                         recommendation={rec}
                         onAddToBasket={handleAddItem}
                         isInBasket={selectedItems.includes(rec.item)}

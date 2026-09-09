@@ -1,5 +1,7 @@
 import React from 'react';
-import { ShoppingBag, X, Trash2, Check, SlidersHorizontal, ArrowRight, Loader2 } from 'lucide-react';
+import { motion, AnimatePresence } from 'framer-motion';
+import { ShoppingBag, X, Trash2, Check, SlidersHorizontal, ArrowRight } from 'lucide-react';
+import { PremiumButton } from '../ui/PremiumButton';
 
 interface BasketViewProps {
   selectedItems: string[];
@@ -48,7 +50,7 @@ export const BasketView: React.FC<BasketViewProps> = ({
   return (
     <div className="surface-card rounded-2xl p-5 sm:p-6 border border-zinc-200 dark:border-white/[0.08] relative overflow-hidden flex flex-col justify-between h-full">
       {selectedItems.length > 0 && (
-        <div className="absolute top-0 right-0 w-48 h-48 bg-emerald-500/5 dark:bg-[#d4ff00]/5 rounded-full blur-2xl pointer-events-none"></div>
+        <div className="absolute top-0 right-0 w-48 h-48 bg-emerald-500/5 dark:bg-[#d4ff00]/5 rounded-full blur-2xl pointer-events-none" />
       )}
 
       <div>
@@ -59,21 +61,34 @@ export const BasketView: React.FC<BasketViewProps> = ({
               <ShoppingBag className="w-4 h-4 stroke-[2.5]" />
             </div>
             <div>
-              <div className="text-xs font-mono uppercase tracking-widest text-zinc-500 dark:text-zinc-400">Basket Canvas</div>
+              <div className="text-xs font-mono uppercase tracking-widest text-zinc-500 dark:text-zinc-400">
+                Basket Canvas
+              </div>
               <h3 className="text-base font-extrabold text-zinc-950 dark:text-white tracking-tight">Your Basket</h3>
-              <p className="text-[11px] text-zinc-500 dark:text-zinc-400 font-medium">Add 2–3 products for best recommendations</p>
+              <p className="text-[11px] text-zinc-500 dark:text-zinc-400 font-medium">
+                Add 2–3 products for best recommendations
+              </p>
             </div>
           </div>
 
           <div className="flex items-center gap-2">
-            <span className="text-xs font-mono px-2.5 py-1 rounded-full bg-zinc-100 dark:bg-white/[0.04] border border-zinc-200 dark:border-white/[0.08] text-zinc-700 dark:text-zinc-300 font-semibold">
+            {/* Animated Item Count Badge */}
+            <motion.span
+              key={selectedItems.length}
+              initial={{ scale: 0.8, opacity: 0 }}
+              animate={{ scale: 1, opacity: 1 }}
+              transition={{ type: 'spring', stiffness: 400, damping: 25 }}
+              className="text-xs font-mono px-2.5 py-1 rounded-full bg-zinc-100 dark:bg-white/[0.04] border border-zinc-200 dark:border-white/[0.08] text-zinc-700 dark:text-zinc-300 font-semibold"
+            >
               {selectedItems.length} {selectedItems.length === 1 ? 'item' : 'items'}
-            </span>
+            </motion.span>
+
             {selectedItems.length > 0 && (
               <button
                 onClick={onClearBasket}
                 className="p-1.5 rounded-lg text-zinc-400 hover:text-red-500 hover:bg-red-50 dark:hover:bg-red-500/10 transition-colors"
                 title="Clear basket"
+                aria-label="Clear all items in basket"
               >
                 <Trash2 className="w-3.5 h-3.5" />
               </button>
@@ -81,26 +96,35 @@ export const BasketView: React.FC<BasketViewProps> = ({
           </div>
         </div>
 
-        {/* Selected Items Shelf */}
+        {/* Selected Items Shelf with Animated Chips */}
         <div className="py-4">
           {selectedItems.length > 0 ? (
             <div className="flex flex-wrap gap-2 max-h-40 overflow-y-auto pr-1">
-              {selectedItems.map((item, idx) => (
-                <div
-                  key={item}
-                  className="group inline-flex items-center gap-2 pl-3 pr-2 py-1.5 rounded-xl bg-zinc-100 dark:bg-zinc-900/90 border border-emerald-500/30 dark:border-[#d4ff00]/30 hover:border-emerald-600 dark:hover:border-[#d4ff00] text-zinc-900 dark:text-white text-xs font-medium transition-all shadow-sm"
-                >
-                  <span className="text-emerald-600 dark:text-[#d4ff00] text-[10px] font-mono font-bold">#{idx + 1}</span>
-                  <span className="capitalize font-sans font-semibold">{item}</span>
-                  <button
-                    onClick={() => onRemoveItem(item)}
-                    className="p-0.5 rounded-md text-zinc-400 hover:text-zinc-900 dark:hover:text-white hover:bg-zinc-200 dark:hover:bg-zinc-800 transition-colors ml-1"
-                    aria-label={`Remove ${item}`}
+              <AnimatePresence mode="popLayout">
+                {selectedItems.map((item, idx) => (
+                  <motion.div
+                    key={item}
+                    layout
+                    initial={{ opacity: 0, scale: 0.8, y: 8 }}
+                    animate={{ opacity: 1, scale: 1, y: 0 }}
+                    exit={{ opacity: 0, scale: 0.8, transition: { duration: 0.15 } }}
+                    transition={{ type: 'spring', stiffness: 500, damping: 30 }}
+                    className="group inline-flex items-center gap-2 pl-3 pr-2 py-1.5 rounded-xl bg-zinc-100 dark:bg-zinc-900/90 border border-emerald-500/30 dark:border-[#d4ff00]/30 hover:border-emerald-600 dark:hover:border-[#d4ff00] text-zinc-900 dark:text-white text-xs font-medium transition-colors shadow-sm"
                   >
-                    <X className="w-3.5 h-3.5" />
-                  </button>
-                </div>
-              ))}
+                    <span className="text-emerald-600 dark:text-[#d4ff00] text-[10px] font-mono font-bold">
+                      #{idx + 1}
+                    </span>
+                    <span className="capitalize font-sans font-semibold">{item}</span>
+                    <button
+                      onClick={() => onRemoveItem(item)}
+                      className="p-0.5 rounded-md text-zinc-400 hover:text-zinc-900 dark:hover:text-white hover:bg-zinc-200 dark:hover:bg-zinc-800 transition-colors ml-1"
+                      aria-label={`Remove ${item} from basket`}
+                    >
+                      <X className="w-3.5 h-3.5" />
+                    </button>
+                  </motion.div>
+                ))}
+              </AnimatePresence>
             </div>
           ) : (
             <div className="py-7 text-center rounded-xl bg-zinc-50 dark:bg-black/20 border border-dashed border-zinc-200 dark:border-white/[0.08] p-4">
@@ -121,7 +145,8 @@ export const BasketView: React.FC<BasketViewProps> = ({
 
           <div className="grid grid-cols-2 gap-2">
             {presets.map(p => {
-              const isMatching = p.items.every(i => selectedItems.includes(i)) && selectedItems.length === p.items.length;
+              const isMatching =
+                p.items.every(i => selectedItems.includes(i)) && selectedItems.length === p.items.length;
               return (
                 <button
                   key={p.label}
@@ -170,32 +195,24 @@ export const BasketView: React.FC<BasketViewProps> = ({
           </div>
         </div>
 
-        <button
+        {/* Tactile Signature Button with Shimmer Highlight */}
+        <PremiumButton
+          variant="primary"
+          size="md"
           onClick={onGetRecommendations}
-          disabled={selectedItems.length === 0 || isLoading}
-          className={`w-full group px-6 py-3.5 rounded-xl font-extrabold text-sm tracking-tight transition-all duration-200 flex items-center justify-center gap-2.5 ${
-            selectedItems.length === 0 || isLoading
-              ? 'bg-zinc-200 text-zinc-400 dark:bg-zinc-800 dark:text-zinc-500 cursor-not-allowed opacity-60'
-              : 'bg-emerald-600 hover:bg-emerald-700 dark:bg-[#d4ff00] dark:hover:bg-[#b8de00] text-white dark:text-zinc-950 shadow-xl shadow-emerald-500/20 dark:shadow-[#d4ff00]/15 active:scale-[0.98]'
-          }`}
+          disabled={selectedItems.length === 0}
+          isLoading={isLoading}
+          loadingText="Finding relevant associations..."
+          icon={<ArrowRight className="w-4 h-4" />}
+          className="w-full"
         >
-          {isLoading ? (
-            <>
-              <Loader2 className="w-4 h-4 animate-spin text-white dark:text-zinc-950" />
-              <span>Finding relevant associations...</span>
-            </>
-          ) : (
-            <>
-              <span>Get Recommendations</span>
-              {selectedItems.length > 0 && (
-                <span className="text-xs font-mono font-bold opacity-85">
-                  ({selectedItems.length} in basket)
-                </span>
-              )}
-              <ArrowRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1" />
-            </>
+          <span>Get Recommendations</span>
+          {selectedItems.length > 0 && !isLoading && (
+            <span className="text-xs font-mono font-bold opacity-85 ml-1">
+              ({selectedItems.length} in basket)
+            </span>
           )}
-        </button>
+        </PremiumButton>
       </div>
     </div>
   );

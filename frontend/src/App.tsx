@@ -9,6 +9,7 @@ import { MetricDeepDive } from './components/MetricDeepDive';
 import { ArchitectureFlow } from './components/ArchitectureFlow';
 import { FinalCTA } from './components/FinalCTA';
 import { FooterEditorial } from './components/FooterEditorial';
+import { AtmosphericBackground } from './components/AtmosphericBackground';
 import { apiService } from './services/api';
 import { HealthResponse, ProductItem, BenchmarkRow } from './types';
 
@@ -84,7 +85,10 @@ export const App: React.FC = () => {
   };
 
   return (
-    <div className="min-h-screen bg-[#f8f9fa] dark:bg-[#08080a] text-zinc-900 dark:text-zinc-100 flex flex-col justify-between selection:bg-emerald-500/20 selection:text-emerald-700 dark:selection:bg-[#d4ff00]/25 dark:selection:text-[#d4ff00] transition-colors duration-300">
+    <div className="min-h-screen bg-[#f8f9fa] dark:bg-[#08080a] text-zinc-900 dark:text-zinc-100 flex flex-col justify-between selection:bg-emerald-500/20 selection:text-emerald-700 dark:selection:bg-[#d4ff00]/25 dark:selection:text-[#d4ff00] transition-colors duration-300 relative">
+      {/* Dim, Non-distracting Atmospheric Background */}
+      <AtmosphericBackground isDarkMode={isDarkMode} />
+
       {/* Floating Apple-Style Navbar with Theme Toggle */}
       <Navbar
         health={health}

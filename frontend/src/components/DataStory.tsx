@@ -1,4 +1,5 @@
 import React, { useEffect, useState, useRef } from 'react';
+import { motion } from 'framer-motion';
 import { Database, Grid, GitFork, ShieldCheck, ArrowRight, Activity, Layers, Sparkles } from 'lucide-react';
 
 const AnimatedNumber: React.FC<{ target: number; formatCommas?: boolean }> = ({ target, formatCommas = true }) => {
@@ -165,8 +166,12 @@ export const DataStory: React.FC = () => {
             const isFinalStage = stg.id === '04';
 
             return (
-              <div
+              <motion.div
                 key={stg.id}
+                initial={{ opacity: 0, y: 16 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: '-40px' }}
+                transition={{ duration: 0.4, delay: parseInt(stg.id, 10) * 0.08, ease: 'easeOut' }}
                 className={`relative rounded-2xl p-5 sm:p-6 transition-all duration-200 flex flex-col justify-between group ${
                   isFinalStage
                     ? 'bg-gradient-to-b from-emerald-500/[0.06] to-transparent dark:from-[#d4ff00]/[0.08] dark:to-transparent border-2 border-emerald-500/40 dark:border-[#d4ff00]/40 shadow-lg shadow-emerald-500/5 dark:shadow-[#d4ff00]/5 hover:border-emerald-500 dark:hover:border-[#d4ff00]'
@@ -241,7 +246,7 @@ export const DataStory: React.FC = () => {
                   </span>
                   <ArrowRight className="w-3 h-3 group-hover:translate-x-0.5 transition-transform" />
                 </div>
-              </div>
+              </motion.div>
             );
           })}
         </div>
