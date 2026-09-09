@@ -10,9 +10,9 @@ export const FooterEditorial: React.FC = () => {
   };
 
   return (
-    <footer className="border-t border-zinc-200/80 dark:border-white/[0.08] bg-zinc-50 dark:bg-[#070709] pt-20 pb-12 text-zinc-500 dark:text-zinc-400 text-xs">
+    <footer className="border-t border-zinc-200/80 dark:border-white/[0.08] bg-zinc-50 dark:bg-[#070709] pt-12 pb-8 text-zinc-500 dark:text-zinc-400 text-xs">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="pb-16 border-b border-zinc-200/80 dark:border-white/[0.06] flex flex-col lg:flex-row items-start lg:items-end justify-between gap-8">
+        <div className="pb-8 sm:pb-10 border-b border-zinc-200/80 dark:border-white/[0.06] flex flex-col lg:flex-row items-start lg:items-end justify-between gap-8">
           <div className="space-y-3 max-w-2xl">
             <span className="text-[10px] font-mono uppercase tracking-widest text-emerald-600 dark:text-[#d4ff00] font-bold">
               BASKETIQ // CLOSING NOTES
@@ -33,7 +33,7 @@ export const FooterEditorial: React.FC = () => {
           </div>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 py-12 border-b border-zinc-200/80 dark:border-white/[0.06]">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 py-8 border-b border-zinc-200/80 dark:border-white/[0.06]">
           <div className="space-y-3">
             <div className="text-xs font-mono uppercase tracking-widest text-zinc-900 dark:text-zinc-300 font-bold">Navigation</div>
             <ul className="space-y-2 text-zinc-600 dark:text-zinc-400">
@@ -136,7 +136,7 @@ export const FooterEditorial: React.FC = () => {
           </div>
         </div>
 
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-zinc-500 dark:text-zinc-400 font-mono">
+        <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-zinc-500 dark:text-zinc-400 font-mono">
           <div>
             &copy; {new Date().getFullYear()} BasketIQ. All rights reserved.
           </div>

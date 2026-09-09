@@ -6,9 +6,9 @@ export const MetricDeepDive: React.FC = () => {
   const [showMath, setShowMath] = useState(false);
 
   return (
-    <section className="py-24 border-t border-zinc-200/80 dark:border-white/[0.06] bg-white dark:bg-[#09090c]">
+    <section className="py-12 md:py-16 border-t border-zinc-200/80 dark:border-white/[0.06] bg-white dark:bg-[#09090c]">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="max-w-3xl mb-14 space-y-3">
+        <div className="max-w-3xl mb-8 sm:mb-10 space-y-2.5">
           <span className="text-[11px] font-mono uppercase tracking-[0.25em] text-emerald-600 dark:text-[#d4ff00] font-semibold">
             04 &mdash; METRIC FOUNDATIONS
           </span>
@@ -20,7 +20,7 @@ export const MetricDeepDive: React.FC = () => {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-8">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-6">
           <button
             onClick={() => setActiveMetric('lift')}
             className={`p-5 rounded-2xl text-left transition-all border ${

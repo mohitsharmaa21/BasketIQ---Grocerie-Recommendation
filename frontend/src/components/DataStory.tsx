@@ -126,13 +126,13 @@ export const DataStory: React.FC = () => {
   ];
 
   return (
-    <section id="pipeline-funnel" className="py-20 md:py-28 relative border-t border-zinc-200/80 dark:border-white/[0.06] bg-[#fafafa] dark:bg-[#08080b]">
+    <section id="pipeline-funnel" className="py-12 md:py-16 relative border-t border-zinc-200/80 dark:border-white/[0.06] bg-[#fafafa] dark:bg-[#08080b]">
       {/* Subtle Background Glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[350px] bg-emerald-500/[0.03] dark:bg-[#d4ff00]/[0.02] rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         {/* Header Strip */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 pb-8 border-b border-zinc-200/80 dark:border-white/[0.08]">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8 pb-6 border-b border-zinc-200/80 dark:border-white/[0.08]">
           <div className="space-y-2 max-w-2xl">
             <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded-md bg-zinc-200/70 dark:bg-white/[0.05] border border-zinc-300/80 dark:border-white/[0.08] text-zinc-800 dark:text-zinc-300 text-[10px] font-mono uppercase tracking-widest font-bold">
               <Activity className="w-3 h-3 text-emerald-600 dark:text-[#d4ff00]" />

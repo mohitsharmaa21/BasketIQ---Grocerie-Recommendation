@@ -10,14 +10,14 @@ interface HeroProps {
 
 export const Hero: React.FC<HeroProps> = ({ onBuildBasket, onExploreModel, isDarkMode }) => {
   return (
-    <section id="hero" className="relative pt-28 pb-16 md:pt-36 md:pb-24 overflow-hidden">
+    <section id="hero" className="relative pt-24 pb-12 md:pt-28 md:pb-16 overflow-hidden">
       {/* Background Ambient Spotlights */}
       <div className="absolute top-10 left-1/2 -translate-x-1/2 w-[800px] h-[300px] bg-gradient-to-b from-emerald-500/10 dark:from-[#d4ff00]/8 to-transparent rounded-full blur-3xl pointer-events-none -z-10"></div>
       <div className="absolute top-1/4 right-0 w-[450px] h-[350px] bg-indigo-500/5 rounded-full blur-3xl pointer-events-none -z-10"></div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Top Header Block */}
-        <div className="text-center max-w-4xl mx-auto space-y-5 mb-12 sm:mb-16">
+        <div className="text-center max-w-4xl mx-auto space-y-4 mb-8 sm:mb-12">
           {/* Eyebrow */}
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-zinc-100 dark:bg-white/[0.04] border border-zinc-200 dark:border-white/[0.08] text-zinc-700 dark:text-zinc-300 text-[11px] font-mono tracking-widest uppercase shadow-sm dark:shadow-none">
             <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 dark:bg-[#d4ff00]"></span>
@@ -60,7 +60,7 @@ export const Hero: React.FC<HeroProps> = ({ onBuildBasket, onExploreModel, isDar
         </div>
 
         {/* Hero Interactive Neural Subgraph System */}
-        <div className="mb-14">
+        <div className="mb-8 sm:mb-10">
           <NeuralNetworkHero isDarkMode={isDarkMode} />
         </div>
 

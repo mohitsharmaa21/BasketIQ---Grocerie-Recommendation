@@ -104,9 +104,9 @@ export const RecommenderSection: React.FC<RecommenderSectionProps> = ({
   };
 
   return (
-    <section id="recommender" className="py-24 md:py-36 relative border-t border-zinc-200/80 dark:border-white/[0.06]">
+    <section id="recommender" className="py-12 md:py-16 relative border-t border-zinc-200/80 dark:border-white/[0.06]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
+        <div className="text-center max-w-3xl mx-auto mb-8 sm:mb-10 space-y-3">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 dark:bg-[#d4ff00]/10 border border-emerald-200 dark:border-[#d4ff00]/25 text-emerald-700 dark:text-[#d4ff00] text-[11px] font-mono uppercase tracking-widest font-bold">
             <Sparkles className="w-3.5 h-3.5" />
             <span>Interactive Core Engine</span>
@@ -122,7 +122,7 @@ export const RecommenderSection: React.FC<RecommenderSectionProps> = ({
         </div>
 
         {/* 2-Column Balanced Workstation Layout */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch mb-12">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch mb-8">
           {/* Left Column: Product Search & Category Shelf */}
           <div className="lg:col-span-7 rounded-3xl surface-card p-6 sm:p-7 space-y-6 border border-zinc-200 dark:border-white/[0.08] flex flex-col justify-between">
             <div>

@@ -40,9 +40,9 @@ export const HowItWorksEditorial: React.FC = () => {
   ];
 
   return (
-    <section id="how-it-works" className="py-24 md:py-36 relative border-t border-zinc-200/80 dark:border-white/[0.06] bg-white dark:bg-[#09090c]">
+    <section id="how-it-works" className="py-12 md:py-16 relative border-t border-zinc-200/80 dark:border-white/[0.06] bg-white dark:bg-[#09090c]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="max-w-3xl mb-16 space-y-3">
+        <div className="max-w-3xl mb-8 sm:mb-10 space-y-2.5">
           <span className="text-[11px] font-mono uppercase tracking-[0.25em] text-emerald-600 dark:text-[#d4ff00] font-semibold">
             02 &mdash; THE PIPELINE
           </span>
