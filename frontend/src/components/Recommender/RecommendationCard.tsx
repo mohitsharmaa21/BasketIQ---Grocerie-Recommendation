@@ -46,7 +46,7 @@ export const RecommendationCard: React.FC<RecommendationCardProps> = ({
         } (Confidence: ${confValue.toFixed(1)}%, Support: ${suppValue.toFixed(2)}%).`;
 
   return (
-    <div className="surface-interactive rounded-2xl p-6 relative overflow-hidden flex flex-col justify-between group">
+    <div className="surface-interactive rounded-2xl p-6 relative overflow-hidden flex flex-col group h-fit transition-all duration-300">
       <div>
         <div className="flex items-center justify-between pb-4 border-b border-zinc-200/80 dark:border-white/[0.06] mb-5">
           <div className="flex items-center gap-2 font-mono text-xs text-zinc-500 dark:text-zinc-400">
